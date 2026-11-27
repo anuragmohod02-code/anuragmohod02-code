@@ -1,5 +1,7 @@
 <div align="center">
 
+![Animated purple wave header](https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,100:06B6D4&height=190&section=header&text=Silicon%20%E2%86%92%20Software&fontSize=42&fontColor=ffffff&animation=fadeIn)
+
 # Hey, I'm Anurag Mohod 👋
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=7C3AED&center=true&vCenter=true&width=600&lines=E%26TC+Engineer+%40+KKWIEER+%2B+IIT+Madras;Smart+India+Hackathon+2025+Winner+%F0%9F%8F%86;Quantum+Computing+Researcher;Edge+AI+%7C+TinyML+%7C+Embedded+Systems)](https://git.io/typing-svg)
@@ -17,6 +19,12 @@
 I'm a dual-degree student pursuing **B.Tech in Electronics & Telecommunication** at K.K. Wagh Institute of Engineering, Nashik, and a **BS in Data Science & Applications** at **IIT Madras** — simultaneously.
 
 My work sits across two worlds: **PCB design, embedded systems, and signal processing** on the hardware side, and **machine learning, deep learning, and quantum computing** on the software side. I'm most passionate about **Edge AI and TinyML** — deploying intelligence directly on constrained hardware.
+
+<div align="center">
+
+![Animated focus areas: build hardware, train intelligence, explore quantum, repeat](https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1200&color=06B6D4&center=true&vCenter=true&width=600&lines=BUILD+HARDWARE+%E2%86%92+TRAIN+INTELLIGENCE;EXPLORE+QUANTUM+%E2%86%92+REPEAT)
+
+</div>
 
 - 🏆 **Smart India Hackathon 2025 — National Winner** (MathWorks Problem Statement)
 - ⚛️ Quantum computing researcher — FPGA pulse sequencing, GRAPE optimal control, superconducting qubit readout
@@ -57,8 +65,8 @@ My work sits across two worlds: **PCB design, embedded systems, and signal proce
 | Project | Tech | Highlight |
 |---|---|---|
 | 🏆 High-Fidelity Traffic Digital Twin | MATLAB, Simulink, RoadRunner | SIH 2025 National Winner |
-| ⚛️ FPGA Quantum Pulse Sequencer | Python, Verilog, GRAPE | 99.88% Gate Fidelity |
-| 🔬 Qubit Readout Pipeline | Python, GMM, Qiskit | 98.7% Readout Fidelity |
+| ⚛️ [FPGA Quantum Pulse Sequencer](https://github.com/anuragmohod02-code/-FPGA-Based-Quantum-Gate-Pulse-Sequencer) | Python, Verilog, GRAPE | 99.88% Gate Fidelity |
+| 🔬 [Qubit Readout Pipeline](https://github.com/anuragmohod02-code/Superconducting-Qubit-Readout-Signal-Processing-Pipeline-) | Python, GMM, Qiskit | 98.7% Readout Fidelity |
 | 🦴 Edge Fossil Classification | MobileNetV2, TFLite | Elsevier (Under Review) |
 | 🌱 Smart EcoRover | ESP32, Embedded C, IoT | Precision Agriculture |
 
@@ -76,10 +84,27 @@ My work sits across two worlds: **PCB design, embedded systems, and signal proce
 
 ---
 
+## 🐍 Contribution Trail
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/anuragmohod02-code/anuragmohod02-code/output/snake-dark.gif">
+  <img alt="Animated snake traversing Anurag's GitHub contribution graph" src="https://raw.githubusercontent.com/anuragmohod02-code/anuragmohod02-code/output/snake.gif">
+</picture>
+
+The contribution animation is refreshed daily by [GitHub Actions](https://github.com/anuragmohod02-code/anuragmohod02-code/actions/workflows/snake.yml); it appears after the first successful workflow run.
+
+</div>
+
+---
+
 <div align="center">
 
 🌐 **[Visit my Portfolio](https://digital-portfolio-anuragteam.vercel.app/)** &nbsp;|&nbsp; 📄 **[Download CV](https://digital-portfolio-anuragteam.vercel.app/Anurag_CV.pdf)**
 
 *"From silicon to software — spanning embedded systems, AI, and quantum computing."*
+
+![Animated purple wave footer](https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,100:06B6D4&height=110&section=footer&animation=fadeIn)
 
 </div>

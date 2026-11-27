@@ -103,6 +103,8 @@ An embedded systems project for precision agriculture.
 
 <div align="center">
 
+![Anurag's GitHub contribution streak](https://streak-stats.demolab.com/?user=anuragmohod02-code&theme=tokyonight&hide_border=true)
+
 ![Anurag's GitHub Stats](https://github-readme-stats.vercel.app/api?username=anuragmohod02-code&show_icons=true&theme=tokyonight&hide_border=true&count_private=true)
 
 ![Most used languages in public repositories](https://github-readme-stats.vercel.app/api/top-langs/?username=anuragmohod02-code&layout=compact&theme=tokyonight&hide_border=true)

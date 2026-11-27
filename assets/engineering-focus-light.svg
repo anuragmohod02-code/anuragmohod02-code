@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 185" width="100%" role="img" aria-label="Four engineering domains: Embedded Hardware, Edge AI and Vision, Digital Twin Simulation, and Quantum DSP">
+  <defs>
+    <style>
+      .card-l { fill: #FFFFFF; stroke: #CBD5E1; stroke-width: 1.4; }
+      .hdr-l {
+        font-family: ui-monospace, 'Cascadia Code', 'Fira Code', Menlo, Consolas, monospace;
+        font-size: 11px;
+        font-weight: 700;
+        fill: #0284C7;
+        letter-spacing: 1px;
+      }
+      .ttl-l {
+        font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Arial, sans-serif;
+        font-size: 17px;
+        font-weight: 700;
+        fill: #0F172A;
+      }
+      .txt-l {
+        font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Arial, sans-serif;
+        font-size: 12.5px;
+        fill: #475569;
+      }
+      .link-line-l {
+        fill: none;
+        stroke: #3B82F6;
+        stroke-width: 2;
+        stroke-dasharray: 6 5;
+        animation: busMoveL 3s linear infinite;
+      }
+      @keyframes busMoveL {
+        from { stroke-dashoffset: 22; }
+        to { stroke-dashoffset: 0; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .link-line-l { animation: none; }
+      }
+    </style>
+  </defs>
+
+  <line x1="276" y1="92" x2="312" y2="92" class="link-line-l"/>
+  <line x1="576" y1="92" x2="612" y2="92" class="link-line-l"/>
+  <line x1="876" y1="92" x2="912" y2="92" class="link-line-l"/>
+
+  <g transform="translate(12, 14)">
+    <rect width="264" height="156" rx="12" class="card-l"/>
+    <rect x="0" y="0" width="264" height="4" rx="2" fill="#2563EB"/>
+    <text x="20" y="34" class="hdr-l">01 // SILICON &amp; FIRMWARE</text>
+    <text x="20" y="64" class="ttl-l">Embedded Systems</text>
+    <text x="20" y="92" class="txt-l">• Verilog FPGA pulse control</text>
+    <text x="20" y="114" class="txt-l">• ESP32, Arduino &amp; IoT nodes</text>
+    <text x="20" y="136" class="txt-l">• PCB layout &amp; AXI4-Lite buses</text>
+  </g>
+
+  <g transform="translate(312, 14)">
+    <rect width="264" height="156" rx="12" class="card-l"/>
+    <rect x="0" y="0" width="264" height="4" rx="2" fill="#0284C7"/>
+    <text x="20" y="34" class="hdr-l">02 // CONSTRAINED ML</text>
+    <text x="20" y="64" class="ttl-l">Edge AI &amp; Vision</text>
+    <text x="20" y="92" class="txt-l">• MobileNetV2 &amp; TFLite TinyML</text>
+    <text x="20" y="114" class="txt-l">• Fault &amp; anomaly classifiers</text>
+    <text x="20" y="136" class="txt-l">• FastAPI &amp; ONNX inference</text>
+  </g>
+
+  <g transform="translate(612, 14)">
+    <rect width="264" height="156" rx="12" class="card-l"/>
+    <rect x="0" y="0" width="264" height="4" rx="2" fill="#0891B2"/>
+    <text x="20" y="34" class="hdr-l">03 // PHYSICAL MODELING</text>
+    <text x="20" y="64" class="ttl-l">Digital Twins &amp; Sim</text>
+    <text x="20" y="92" class="txt-l">• MATLAB, Simulink &amp; RoadRunner</text>
+    <text x="20" y="114" class="txt-l">• 6-stage cryogenic ODE solver</text>
+    <text x="20" y="136" class="txt-l">• Digital PID &amp; traffic systems</text>
+  </g>
+
+  <g transform="translate(912, 14)">
+    <rect width="276" height="156" rx="12" class="card-l"/>
+    <rect x="0" y="0" width="276" height="4" rx="2" fill="#0369A1"/>
+    <text x="20" y="34" class="hdr-l">04 // QUANTUM &amp; SIGNALS</text>
+    <text x="20" y="64" class="ttl-l">Quantum DSP</text>
+    <text x="20" y="92" class="txt-l">• DRAG &amp; GRAPE pulse synthesis</text>
+    <text x="20" y="114" class="txt-l">• Heterodyne DDC &amp; FIR filters</text>
+    <text x="20" y="136" class="txt-l">• Wiener, GMM &amp; LDA readout</text>
+  </g>
+</svg>

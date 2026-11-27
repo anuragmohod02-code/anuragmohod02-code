@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 28" width="100%" role="presentation" aria-hidden="true">
+  <defs>
+    <linearGradient id="div-l" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F8FAFC" stop-opacity="0"/>
+      <stop offset="20%" stop-color="#93C5FD" stop-opacity="0.8"/>
+      <stop offset="50%" stop-color="#0284C7" stop-opacity="1"/>
+      <stop offset="80%" stop-color="#93C5FD" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#F8FAFC" stop-opacity="0"/>
+    </linearGradient>
+    <style>
+      .bus-l { fill: none; stroke: url(#div-l); stroke-width: 1.5; }
+      .scan-l {
+        fill: none;
+        stroke: #0284C7;
+        stroke-width: 2.5;
+        stroke-dasharray: 80 1120;
+        animation: busScanL 5s linear infinite;
+      }
+      @keyframes busScanL {
+        from { stroke-dashoffset: 1200; }
+        to { stroke-dashoffset: 0; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .scan-l { animation: none; opacity: 0; }
+      }
+    </style>
+  </defs>
+  <line x1="40" y1="14" x2="1160" y2="14" class="bus-l"/>
+  <line x1="40" y1="14" x2="1160" y2="14" class="scan-l"/>
+  <polygon points="600,6 608,14 600,22 592,14" fill="#FFFFFF" stroke="#0284C7" stroke-width="1.8"/>
+  <circle cx="540" cy="14" r="2.5" fill="#2563EB"/>
+  <circle cx="660" cy="14" r="2.5" fill="#2563EB"/>
+</svg>

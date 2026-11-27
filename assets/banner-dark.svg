@@ -1,0 +1,145 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="100%" role="img" aria-label="Anurag Mohod - Embedded Systems, Edge AI, Signal Processing, and Quantum Hardware">
+  <defs>
+    <linearGradient id="bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070B14"/>
+      <stop offset="55%" stop-color="#0B1324"/>
+      <stop offset="100%" stop-color="#0D1B2E"/>
+    </linearGradient>
+    <linearGradient id="accent-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3B82F6"/>
+      <stop offset="50%" stop-color="#06B6D4"/>
+      <stop offset="100%" stop-color="#22D3EE"/>
+    </linearGradient>
+    <linearGradient id="wave-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2563EB" stop-opacity="0.1"/>
+      <stop offset="45%" stop-color="#06B6D4" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.25"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1E293B" stroke-width="0.7" opacity="0.55"/>
+    </pattern>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="2.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <style>
+      .trace {
+        fill: none;
+        stroke: #1D4ED8;
+        stroke-width: 1.5;
+        opacity: 0.45;
+      }
+      .pulse-line {
+        fill: none;
+        stroke: url(#accent-grad);
+        stroke-width: 2;
+        stroke-dasharray: 90 420;
+        animation: flow 6s linear infinite;
+      }
+      .pulse-line-slow {
+        fill: none;
+        stroke: #22D3EE;
+        stroke-width: 1.5;
+        stroke-dasharray: 60 360;
+        animation: flow 8s linear infinite reverse;
+      }
+      .drag-wave {
+        fill: none;
+        stroke: url(#wave-grad);
+        stroke-width: 2.2;
+        stroke-dasharray: 640;
+        stroke-dashoffset: 640;
+        animation: drawWave 4.5s ease-in-out infinite alternate;
+      }
+      .node-pulse {
+        animation: ping 2.8s ease-in-out infinite;
+      }
+      .title {
+        font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif;
+        font-weight: 800;
+        font-size: 48px;
+        fill: #F8FAFC;
+        letter-spacing: 2px;
+      }
+      .subtitle {
+        font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif;
+        font-weight: 500;
+        font-size: 18px;
+        fill: #CBD5E1;
+      }
+      .mono {
+        font-family: ui-monospace, 'Cascadia Code', 'Fira Code', Menlo, Consolas, monospace;
+        font-size: 13px;
+        fill: #22D3EE;
+        letter-spacing: 0.8px;
+      }
+      .tag-text {
+        font-family: ui-monospace, 'Cascadia Code', 'Fira Code', Menlo, Consolas, monospace;
+        font-size: 12px;
+        font-weight: 600;
+        fill: #E0F2FE;
+      }
+      @keyframes flow {
+        from { stroke-dashoffset: 510; }
+        to { stroke-dashoffset: 0; }
+      }
+      @keyframes drawWave {
+        0% { stroke-dashoffset: 480; opacity: 0.55; }
+        100% { stroke-dashoffset: 0; opacity: 1; }
+      }
+      @keyframes ping {
+        0%, 100% { opacity: 0.45; }
+        50% { opacity: 1; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .pulse-line, .pulse-line-slow, .drag-wave, .node-pulse {
+          animation: none;
+          stroke-dashoffset: 0;
+          opacity: 1;
+        }
+      }
+    </style>
+  </defs>
+
+  <rect width="1200" height="320" rx="14" fill="url(#bg-grad)"/>
+  <rect width="1200" height="320" rx="14" fill="url(#grid)"/>
+  <rect x="1" y="1" width="1198" height="318" rx="13" fill="none" stroke="#1E3A5F" stroke-width="1.5"/>
+
+  <path class="trace" d="M 0 34 H 260 L 286 52 H 540"/>
+  <path class="pulse-line" d="M 0 34 H 260 L 286 52 H 540"/>
+  <path class="trace" d="M 0 294 H 240 L 266 280 H 710 L 736 294 H 1040"/>
+  <path class="pulse-line-slow" d="M 0 294 H 240 L 266 280 H 710 L 736 294 H 1040"/>
+  <path class="trace" d="M 760 44 H 950 L 985 78 H 1200"/>
+  <path class="pulse-line" d="M 760 44 H 950 L 985 78 H 1200"/>
+
+  <circle cx="540" cy="52" r="4" fill="#0B1324" stroke="#22D3EE" stroke-width="2" class="node-pulse"/>
+  <circle cx="710" cy="280" r="3.5" fill="#0B1324" stroke="#3B82F6" stroke-width="2"/>
+  <circle cx="760" cy="44" r="4" fill="#0B1324" stroke="#22D3EE" stroke-width="2" class="node-pulse"/>
+
+  <g transform="translate(790, 92)">
+    <rect x="0" y="0" width="356" height="176" rx="10" fill="#080F1D" stroke="#1E3A5F" stroke-width="1.2" opacity="0.92"/>
+    <line x1="18" y1="88" x2="338" y2="88" stroke="#1E293B" stroke-width="1" stroke-dasharray="4 4"/>
+    <line x1="178" y1="22" x2="178" y2="154" stroke="#1E293B" stroke-width="1" stroke-dasharray="4 4"/>
+    <path class="drag-wave" filter="url(#glow)" d="M 24 88 C 52 88, 66 86, 86 72 C 102 60, 114 114, 130 56 C 146 2, 162 150, 178 30 C 194 150, 210 2, 226 56 C 242 114, 254 60, 270 72 C 290 86, 304 88, 332 88"/>
+    <circle cx="178" cy="30" r="3.5" fill="#22D3EE" class="node-pulse"/>
+    <text x="18" y="22" class="mono" style="font-size:10px;fill:#64748B;">SIGNAL // SILICON → SOFTWARE</text>
+    <text x="18" y="162" class="mono" style="font-size:10px;fill:#38BDF8;">f_res · EDGE_AI · DSP · FPGA</text>
+  </g>
+
+  <g transform="translate(56, 62)">
+    <rect x="0" y="0" width="340" height="26" rx="13" fill="#0F2744" stroke="#0284C7" stroke-width="1"/>
+    <circle cx="16" cy="13" r="4" fill="#22D3EE" class="node-pulse"/>
+    <text x="30" y="17" class="tag-text">OPEN TO INTERNSHIPS &amp; RESEARCH</text>
+
+    <text x="0" y="84" class="title">ANURAG MOHOD</text>
+    <rect x="0" y="98" width="112" height="3.5" rx="2" fill="url(#accent-grad)"/>
+
+    <text x="0" y="132" class="subtitle">B.Tech E&amp;TC (KKWIEER)  ·  BS Data Science &amp; Applications (IIT Madras)</text>
+    <text x="0" y="164" class="mono">EMBEDDED SYSTEMS  |  EDGE AI &amp; TINYML  |  DIGITAL TWINS  |  QUANTUM DSP</text>
+
+    <text x="0" y="208" class="subtitle" style="font-size:14px;fill:#94A3B8;">Engineering intelligent systems from constrained silicon to physical simulation.</text>
+  </g>
+</svg>

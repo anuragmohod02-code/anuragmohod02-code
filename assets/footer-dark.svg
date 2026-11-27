@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 112" width="100%" role="img" aria-label="Engineering intelligence from silicon to software">
+  <defs>
+    <linearGradient id="ft-d" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#070B14"/>
+      <stop offset="50%" stop-color="#0D1B2E"/>
+      <stop offset="100%" stop-color="#070B14"/>
+    </linearGradient>
+    <linearGradient id="ft-line-d" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1E3A5F" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#22D3EE" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#1E3A5F" stop-opacity="0"/>
+    </linearGradient>
+    <style>
+      .quote-d {
+        font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Arial, sans-serif;
+        font-size: 15px;
+        font-weight: 500;
+        fill: #CBD5E1;
+      }
+      .sig-d {
+        font-family: ui-monospace, 'Cascadia Code', 'Fira Code', Menlo, Consolas, monospace;
+        font-size: 11.5px;
+        fill: #38BDF8;
+        letter-spacing: 1px;
+      }
+      .ft-pulse-d {
+        fill: none;
+        stroke: #22D3EE;
+        stroke-width: 2;
+        stroke-dasharray: 100 1100;
+        animation: ftFlow 6s linear infinite;
+      }
+      @keyframes ftFlow {
+        from { stroke-dashoffset: 1200; }
+        to { stroke-dashoffset: 0; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .ft-pulse-d { animation: none; opacity: 0; }
+      }
+    </style>
+  </defs>
+  <rect width="1200" height="112" rx="12" fill="url(#ft-d)" stroke="#1E3A5F" stroke-width="1.2"/>
+  <line x1="40" y1="22" x2="1160" y2="22" stroke="url(#ft-line-d)" stroke-width="1.2"/>
+  <line x1="40" y1="22" x2="1160" y2="22" class="ft-pulse-d"/>
+  <text x="600" y="56" text-anchor="middle" class="quote-d">Engineering intelligence from silicon to software — reliable, constrained, and physically grounded.</text>
+  <text x="600" y="84" text-anchor="middle" class="sig-d">ANURAG MOHOD  ·  E&amp;TC + DATA SCIENCE  ·  HARDWARE × AI × QUANTUM</text>
+</svg>
